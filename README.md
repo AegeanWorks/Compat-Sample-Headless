@@ -5,13 +5,12 @@
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AL--1.1-2f9e44" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
 <!-- aegean:media:end -->
 
-
 Built for AIKit (ADR-315): headless proof sample for the AI-compat drive
 contract: `inventory.py` lists the
 CLI and handler entry points, and `demo.py` prints seeded `WORLD-DELTA` lines.
 No interface, no dependencies.
-> **Archived**: Retired experiment (archived 2026-11-05). This project is read-only; its GitHub repository is archived.
 
+> **Archived**: Retired experiment (archived 2026-11-05). This project is read-only; its GitHub repository is archived.
 
 ## ⚡ 30-Second Cold-Start Quick Reference
 
