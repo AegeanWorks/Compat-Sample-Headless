@@ -17,5 +17,11 @@
   "ui_kind": "library",
   "ui_evidence": [],
   "ui_checked_at": "2026-11-03",
-  "ui_source": "detected"
+  "ui_source": "detected",
+  "archived": true,
+  "archived_at": "2026-11-05",
+  "archive_reason": "Retired experiment",
+  "archive_repo": "AegeanWorks/Compat-Sample-Headless",
+  "archive_description": "[ARCHIVED] Built for AIKit (ADR-315): headless proof sample for the AI-compat drive contract.",
+  "archive_origin": "projects/Compat-Sample-Headless"
 }
